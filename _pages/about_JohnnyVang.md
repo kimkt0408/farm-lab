@@ -5,8 +5,8 @@
 
 <h4 style="margin-bottom: 0.5rem; font-size: 1.1rem;">Education</h4>
 <div style="font-size: 0.9rem; line-height: 1.8;">
-<!-- <div><strong>Ph.D.</strong>: Mechanical Engineering, Purdue University, 2026 (Advisor: <a href="https://multiscalerobotics.org" target="_blank">Dr. David J. Cappelleri</a>)</div> -->
-<!-- <div><strong>M.S.</strong>: Mechanical Engineering, Korea University, 2021 (Advisor: <a href="https://isr.korea.ac.kr/" target="_blank">Dr. Woojin Chung</a>)</div> -->
+<!-- <div><strong>Ph.D.</strong>: Mechanical Engineering, Purdue University, 2026 (Advisor: <a href="https://multiscalerobotics.org">Dr. David J. Cappelleri</a>)</div> -->
+<!-- <div><strong>M.S.</strong>: Mechanical Engineering, Korea University, 2021 (Advisor: <a href="https://isr.korea.ac.kr/">Dr. Woojin Chung</a>)</div> -->
 <div><strong>M.S.</strong>: Robotics, Oregon State University, 2020</div>
 <div><strong>B.S.</strong>: Mechanical Engineering, California State University, Fresno, 2015</div>
 </div>
@@ -22,8 +22,8 @@
   <a href="https://www.linkedin.com/in/johnnyjvang/" style="margin-right: 0.5rem;"><i class="fab fa-linkedin"></i></a>
   <!-- <a href="https://scholar.google.com/citations?user=6FfnTeYAAAAJ&hl=en" style="margin-right: 0.5rem;"><i class="ai ai-google-scholar"></i></a> -->
   <!-- <a href="https://drive.google.com/file/d/1g6f5Klw94DWswm-HU9RC19YKRJzHuHQe/view?usp=drive_link" style="margin-right: 0.5rem;"><i class="ai ai-cv"></i></a> -->
-  <a href="https://johnnyjvang.github.io/"><i class="fas fa-globe"></i></a>
-  <a href="https://github.com/johnnyjvang" target="_blank" style="margin-right: 0.5rem;"><i class="fab fa-github"></i></a>
+  <a href="https://johnnyjvang.github.io/" style="margin-right: 0.5rem;"><i class="fas fa-globe"></i></a>
+  <a href="https://github.com/johnnyjvang" style="margin-right: 0.5rem;"><i class="fab fa-github"></i></a>
 </div>
 
 </div>
