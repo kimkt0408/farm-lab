@@ -62,5 +62,5 @@ profiles:
   #   image: alumni_photo.png
   #   content: about_alumni.md
   #   image_circular: true
-  #   more_info: 
+  #   more_info:
 ---

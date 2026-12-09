@@ -9,6 +9,7 @@ nav_order: 6
 ### 📢 Current Openings
 
 We currently have specific openings for:
+
 - **Ph.D. Student (Fall 2027) - Robotic Sensing for Agricultural Systems** ([View Job Description](https://lnkd.in/p/eT_8cWsv)) - Posted: November 2026
 
 For general inquiries about other positions, see below.
@@ -18,6 +19,7 @@ For general inquiries about other positions, see below.
 ### 📢 General Opportunities
 
 We are looking for highly motivated students and postdoctoral researchers to join our team! Our main research topics include, but are not limited to:
+
 - Field robotics and automation
 - Machine learning for agricultural applications
 - Multi-robot systems
@@ -52,15 +54,17 @@ If you are interested in pursuing a Ph.D. in our lab, please:
 #### Undergraduate & Master Students
 
 NC State undergraduate and master students interested in research opportunities should:
+
 - Have taken or are currently taking relevant coursework in robotics, sensors, programming, or related areas
 - Have experience with programming in Linux Ubuntu, ROS1/2, C++, Python
 - Be able to participate in research for at least one year
 
 **To Apply:** Feel free to email me at [kkim48@ncsu.edu](mailto:kkim48@ncsu.edu) with:
-   - **Email Subject:** `[FARM LAB: Undergrad/Master Application] Your Name`
-   - Your CV
-   - Research interests
-   - Unofficial transcript
+
+- **Email Subject:** `[FARM LAB: Undergrad/Master Application] Your Name`
+- Your CV
+- Research interests
+- Unofficial transcript
 
 ---
 
@@ -69,27 +73,30 @@ NC State undergraduate and master students interested in research opportunities 
 We have openings for postdoctoral researchers:
 
 **Requirements:**
+
 - Ph.D. in Robotics, Biological and Agricultural Engineering, Mechanical Engineering, Computer Science, or related fields
 - Strong publication record
 - Expertise in one or more: robot perception, planning, control, or learning
 
 **To Apply:** Feel free to email me at [kkim48@ncsu.edu](mailto:kkim48@ncsu.edu) with:
-   - **Email Subject:** `[FARM LAB: PostDoc Application] Your Name`
-   - Your CV
-   - Research statement
-   - Relevant publications (if any)
+
+- **Email Subject:** `[FARM LAB: PostDoc Application] Your Name`
+- Your CV
+- Research statement
+- Relevant publications (if any)
 
 ---
 
 #### Visiting Scholars
 
-We welcome visiting scholars and researchers. 
+We welcome visiting scholars and researchers.
 
 **To Apply:** Feel free to email me at [kkim48@ncsu.edu](mailto:kkim48@ncsu.edu) with:
-   - **Email Subject:** `[FARM LAB: VisitingScholar Application] Your Name`
-   - Your CV
-   - Research statement
-   - Relevant publications (if any)
+
+- **Email Subject:** `[FARM LAB: VisitingScholar Application] Your Name`
+- Your CV
+- Research statement
+- Relevant publications (if any)
 
 ---
 
