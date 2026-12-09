@@ -28,7 +28,7 @@ profiles:
 
   - category: Ph.D. Students
     align: left
-    image: 
+    image: wolfpack_logo.png
     content: about_JaydeepRamnani.md
     image_circular: true # crops the image to make it circular
     more_info:
