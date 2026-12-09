@@ -5,8 +5,8 @@
 
 <h4 style="margin-bottom: 0.5rem; font-size: 1.1rem;">Education</h4>
 <div style="font-size: 0.9rem; line-height: 1.8;">
-<div><strong>Ph.D.</strong>: Mechanical Engineering, Purdue University, 2026 (Advisor: <a href="https://multiscalerobotics.org" target="_blank">Dr. David J. Cappelleri</a>)</div>
-<div><strong>M.S.</strong>: Mechanical Engineering, Korea University, 2021 (Advisor: <a href="https://isr.korea.ac.kr/" target="_blank">Dr. Woojin Chung</a>)</div>
+<div><strong>Ph.D.</strong>: Mechanical Engineering, Purdue University, 2026 (Advisor: <a href="https://multiscalerobotics.org">Dr. David J. Cappelleri</a>)</div>
+<div><strong>M.S.</strong>: Mechanical Engineering, Korea University, 2021 (Advisor: <a href="https://isr.korea.ac.kr/">Dr. Woojin Chung</a>)</div>
 <div><strong>B.S.</strong>: Mechanical Engineering, Korea University, 2019</div>
 </div>
 
@@ -17,7 +17,7 @@
   <a href="https://scholar.google.com/citations?user=6FfnTeYAAAAJ&hl=en" style="margin-right: 0.5rem;"><i class="ai ai-google-scholar"></i></a>
   <a href="https://drive.google.com/file/d/1g6f5Klw94DWswm-HU9RC19YKRJzHuHQe/view?usp=drive_link" style="margin-right: 0.5rem;"><i class="ai ai-cv"></i></a>
   <a href="https://bae.ncsu.edu/people/kitae-kim" style="margin-right: 0.5rem;"><i class="fas fa-globe"></i></a>
-  <a href="https://github.com/farm-lab-robotics" target="_blank" style="margin-right: 0.5rem;"><i class="fab fa-github"></i></a>
+  <a href="https://github.com/farm-lab-robotics" style="margin-right: 0.5rem;"><i class="fab fa-github"></i></a>
 </div>
 
 </div>
