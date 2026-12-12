@@ -22,7 +22,7 @@
   <a href="https://www.linkedin.com/in/jaydeep-ramnani/" style="margin-right: 0.5rem;"><i class="fab fa-linkedin"></i></a>
   <!-- <a href="https://scholar.google.com/citations?user=6FfnTeYAAAAJ&hl=en" style="margin-right: 0.5rem;"><i class="ai ai-google-scholar"></i></a> -->
   <!-- <a href="https://drive.google.com/file/d/1g6f5Klw94DWswm-HU9RC19YKRJzHuHQe/view?usp=drive_link" style="margin-right: 0.5rem;"><i class="ai ai-cv"></i></a> -->
-  <a href="https://sites.google.com/view/jaydeepramnani/"><i class="fas fa-globe"></i></a>
+  <a href="https://sites.google.com/view/jaydeepramnani/" style="margin-right: 0.5rem;"><i class="fas fa-globe"></i></a>
   <a href="https://github.com/Jaydeep33" target="_blank" style="margin-right: 0.5rem;"><i class="fab fa-github"></i></a>
 </div>
 
